@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TripSathi — Plan the journey together</title>
+<meta name="description" content="TripSathi is a group travel platform: shared itineraries, expense splitting, packing lists and a photo gallery for every trip.">
+<meta name="theme-color" content="#14110f">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anton-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/hero-image.jpg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Weathered-print filter used by the hero lettering -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="worn" x="-4%" y="-10%" width="108%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".03 .05" numOctaves="3" seed="4" result="warp"/>
+    <feDisplacementMap in="SourceGraphic" in2="warp" scale="7" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="9" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  7 0 0 0 -2.3" result="speck"/>
+    <feComposite in="rough" in2="speck" operator="in" result="eroded"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".003 .7" numOctaves="1" seed="2" result="scr"/>
+    <feColorMatrix in="scr" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  18 0 0 0 -12.4" result="scratch"/>
+    <feComposite in="eroded" in2="scratch" operator="out"/>
+  </filter>
+</svg>
+
+<header class="site-header" id="siteHeader" data-tone="over-hero">
+  <a class="logo" href="#top" aria-label="TripSathi home">Trip<span>Sathi</span></a>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="#destinations">Discover</a>
+    <a href="#platform">My Trips</a>
+    <a href="#platform">Itinerary</a>
+    <a href="#platform">Expenses</a>
+    <a href="#platform">Memories</a>
+    <a href="#footer">About</a>
+    <a class="nav-cta" href="#platform">Get started</a>
+  </nav>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i><i></i></button>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="scene" aria-label="Upper Mustang" id="hero" data-len="5.2" data-pan="32,64" data-tone="over-hero">
+<div class="stage"><img class="photo" src="assets/hero-image.jpg" width="2576" height="1718" alt="A lone hiker crosses a snowfield below a dark forest and a rocky peak" fetchpriority="high"><i class="dim"></i><video data-clip="zoom" poster="assets/zoom-poster.jpg" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<div class="shade"></div><div class="hero-title" id="heroTitle">
+      <h1 class="sr-only">Upper Mustang — The Last Forbidden Kingdom</h1>
+      <svg class="t-wide" viewBox="0 0 1000 152" aria-hidden="true"><g filter="url(#worn)"><text x="0" y="146" font-size="165" textLength="1000" lengthAdjust="spacingAndGlyphs">UPPER MUSTANG</text></g></svg>
+      <svg class="t-tall" viewBox="0 0 1000 660" aria-hidden="true"><g filter="url(#worn)"><text x="0" y="372" font-size="433" textLength="1000" lengthAdjust="spacingAndGlyphs">UPPER</text><text x="0" y="650" font-size="283" textLength="1000" lengthAdjust="spacingAndGlyphs">MUSTANG</text></g></svg>
+      <p class="hero-sub">The last forbidden kingdom</p>
+    </div>
+<p class="hero-statement" id="heroStatement">Some journeys take you beyond everything familiar.</p>
+<div class="scroll-cue" id="scrollCue" aria-hidden="true"><span>Scroll</span><i></i></div><i class="bar" aria-hidden="true"></i></div></section>
+
+<!-- ================= INTRO ================= -->
+<section class="intro light" id="platform" data-tone="light">
+  <div class="intro-grid">
+    <h2 class="intro-title reveal">The journey<br>is better<br>together.</h2>
+    <figure class="intro-photo"><img src="assets/crop-skier.webp" width="700" height="700" loading="lazy" alt="A skier crossing an open snow field"><figcaption>Field note: the best photograph is rarely the one you planned.</figcaption></figure>
+    <div class="intro-copy">
+      <p class="lede">From the first plan to the final photograph, TripSathi brings every part of your journey together.</p>
+      <p>One shared space for the people you travel with. Plan the days, split the costs honestly, pack without doubling up, and keep the pictures in one place.</p>
+    </div>
+    <ul class="features">
+      <li><h3>Trips</h3><p>Create a trip, invite your group with a code, and see who is in.</p></li>
+      <li><h3>Itinerary</h3><p>Day-by-day plans everyone can edit, with notes and estimated costs.</p></li>
+      <li><h3>Expenses</h3><p>Log what was paid, choose who shares it, settle up in the fewest transfers.</p></li>
+      <li><h3>Checklists</h3><p>A shared packing list plus a personal one for each traveller.</p></li>
+      <li><h3>Memories</h3><p>A gallery of the trip, with captions and who took each shot.</p></li>
+      <li><h3>Overview</h3><p>Budget, spending and progress in a single glance, ready to export.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="scene" id="dawn" data-len="1.54" data-pan="30,50" data-tone="over-hero">
+<div class="stage"><video data-clip="sunrise" poster="assets/sunrise-poster.jpg" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<div class="shade"></div><h2 class="scene-text">Explore beyond<br>the ordinary.</h2><i class="veil"></i><i class="bar" aria-hidden="true"></i></div></section>
+
+<!-- ================= DESTINATIONS ================= -->
+<section class="destinations dark" id="destinations" data-tone="dark">
+  <header class="dest-head">
+    
+    <p>Starting points for your next trip. Choose a place to look closer. Details are sample notes, so confirm permits, routes and seasons with official sources before travelling.</p>
+  </header>
+  <div class="dest-grid" id="destGrid"></div>
+</section>
+<section class="scene" id="dusk" data-len="2.4" data-pan="62,70" data-tone="over-hero">
+<div class="stage"><video data-clip="sunset" poster="assets/sunset-poster.jpg" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<div class="shade"></div><p class="scene-text">The best journeys are the ones we remember together.</p><i class="bar" aria-hidden="true"></i></div></section>
+</main>
+
+<dialog class="dest-dialog" id="destDialog" aria-labelledby="dlgTitle">
+  <button class="dlg-close" id="dlgClose" aria-label="Close">Close</button>
+  <div class="dlg-body" id="dlgBody"></div>
+</dialog>
+
+<footer class="footer" id="footer" data-tone="dark">
+  
+  <div class="footer-cols">
+    <div><a class="logo" href="#top">Trip<span>Sathi</span></a><p class="muted">Group travel, planned in one place. Starting in the Himalaya.</p></div>
+    <div><h4>Explore</h4><a href="#destinations">Discover</a><a href="#platform">How it works</a></div>
+    <div><h4>Platform</h4><a href="#platform">Trips</a><a href="#platform">Itinerary</a><a href="#platform">Expenses</a><a href="#platform">Memories</a></div>
+    <div><h4>Contact</h4><p class="muted">hello@tripsathi.example<br>Kathmandu, Nepal<br>Social links: add yours here</p></div>
+  </div>
+  <p class="copy">© 2026 TripSathi. Opening photograph: Ali Kazal / Unsplash. Some imagery is illustrative.</p>
+</footer>
+
+<script src="js/destinations.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
